@@ -1,0 +1,26 @@
+# Version note v01: keep generated media, login profiles, and job data out of git.
+
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+data/
+jobs/
+outputs/
+captures/
+media/
+*.mp3
+*.m4a
+*.aac
+*.mp4
+*.ts
+*.m3u8
+
+.chrome-*/
+.env
+*.log
+*.err
+_manifest.json
+_validation.json
+

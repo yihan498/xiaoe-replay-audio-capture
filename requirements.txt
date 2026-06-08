@@ -1,0 +1,3 @@
+# Version note v01: minimal Python dependency used only to locate a portable ffmpeg binary.
+imageio-ffmpeg>=0.6.0
+
